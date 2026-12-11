@@ -1,0 +1,122 @@
+[
+  {
+    "id": "plain",
+    "name": "평지",
+    "passable": true,
+    "base_stat_modifier": 1.0,
+    "hp_regen_rate": 0.0,
+    "allowed_magic_elements": ["fire", "wind", "divine", "support"],
+    "move_costs": {
+      "infantry": 1,
+      "cavalry": 1,
+      "archer": 1,
+      "strategist": 1
+    },
+    "affinity_overrides": {},
+    "color": "#6f8f54"
+  },
+  {
+    "id": "forest",
+    "name": "숲",
+    "passable": true,
+    "base_stat_modifier": 1.0,
+    "hp_regen_rate": 0.0,
+    "allowed_magic_elements": ["fire", "divine", "support"],
+    "move_costs": {
+      "infantry": 2,
+      "cavalry": 3,
+      "archer": 2,
+      "strategist": 2
+    },
+    "affinity_overrides": {
+      "infantry": 1.1,
+      "cavalry": 0.9,
+      "archer": 1.1
+    },
+    "color": "#3c693e"
+  },
+  {
+    "id": "wasteland",
+    "name": "황무지",
+    "passable": true,
+    "base_stat_modifier": 0.9,
+    "hp_regen_rate": 0.0,
+    "allowed_magic_elements": ["fire", "wind", "earth", "divine", "support"],
+    "move_costs": {
+      "infantry": 2,
+      "cavalry": 2,
+      "archer": 2,
+      "strategist": 2
+    },
+    "affinity_overrides": {
+      "infantry": 1.0
+    },
+    "color": "#9b8763"
+  },
+  {
+    "id": "shallow_water",
+    "name": "여울",
+    "passable": true,
+    "base_stat_modifier": 0.8,
+    "hp_regen_rate": 0.0,
+    "allowed_magic_elements": ["water", "wind", "divine", "support"],
+    "move_costs": {
+      "infantry": 2,
+      "cavalry": 3,
+      "archer": 2,
+      "strategist": 3
+    },
+    "affinity_overrides": {},
+    "color": "#3a8999"
+  },
+  {
+    "id": "village",
+    "name": "병영",
+    "passable": true,
+    "base_stat_modifier": 1.1,
+    "hp_regen_rate": 0.2,
+    "allowed_magic_elements": ["fire", "divine", "support"],
+    "move_costs": {
+      "infantry": 1,
+      "cavalry": 1,
+      "archer": 1,
+      "strategist": 1
+    },
+    "affinity_overrides": {},
+    "color": "#a98c58"
+  },
+  {
+    "id": "fortress",
+    "name": "관문",
+    "passable": true,
+    "base_stat_modifier": 1.2,
+    "hp_regen_rate": 0.2,
+    "allowed_magic_elements": ["fire", "divine", "support"],
+    "move_costs": {
+      "infantry": 1,
+      "cavalry": 1,
+      "archer": 1,
+      "strategist": 1
+    },
+    "affinity_overrides": {
+      "cavalry": 1.0
+    },
+    "color": "#8f7e6c"
+  },
+  {
+    "id": "wall",
+    "name": "성벽",
+    "passable": false,
+    "base_stat_modifier": 1.0,
+    "hp_regen_rate": 0.0,
+    "allowed_magic_elements": [],
+    "move_costs": {
+      "infantry": 99,
+      "cavalry": 99,
+      "archer": 99,
+      "strategist": 99
+    },
+    "affinity_overrides": {},
+    "color": "#454a54"
+  }
+]

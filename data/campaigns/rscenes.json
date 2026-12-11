@@ -1,0 +1,218 @@
+[
+  {
+    "id": "rscene_ch01",
+    "chapterIndex": 0,
+    "locationName": "변방 성곽 거리",
+    "backgroundKey": "border_street",
+    "actors": [
+      { "id": "ally_lord", "name": "주인공", "spriteKey": "warlord", "xPct": 44, "yPct": 58 },
+      { "id": "ally_infantry", "name": "호위대장", "spriteKey": "infantry", "xPct": 31, "yPct": 66 },
+      { "id": "ally_cavalry", "name": "선봉장", "spriteKey": "cavalry", "xPct": 56, "yPct": 48, "flipX": true },
+      { "id": "ally_strategist", "name": "군사", "spriteKey": "strategist", "xPct": 61, "yPct": 68, "flipX": true }
+    ],
+    "steps": [
+      {
+        "type": "dialogue",
+        "speakerId": "ally_strategist",
+        "speakerName": "군사",
+        "portraitId": "ally_strategist",
+        "text": "주공, 황실의 권위가 무너진 지금 북방 변방 관문에 반군이 웅거하고 있습니다. 오늘이 바로 우리 군의 첫 기치를 올릴 때입니다."
+      },
+      {
+        "type": "dialogue",
+        "speakerId": "ally_infantry",
+        "speakerName": "호위대장",
+        "portraitId": "ally_infantry",
+        "text": "병사들의 사기는 충천합니다! 다만 주공께서 어떤 명분으로 이 난세를 헤쳐나가실지 장수들이 귀를 기울이고 있습니다."
+      },
+      {
+        "type": "choice",
+        "prompt": "난세를 마주한 군주로서 어떤 길을 택하시겠습니까?",
+        "options": [
+          {
+            "label": "힘으로 난세를 평정하고 새 질서를 세운다. (패도 ▲)",
+            "ambitionDelta": 25,
+            "setFlag": "ch01_paedo",
+            "replySpeakerId": "ally_lord",
+            "replySpeakerName": "주인공",
+            "replyPortraitId": "ally_lord",
+            "replyText": "그것도 내 바람이지. 어지러운 세상은 오직 압도적인 무력과 결단으로만 바로잡을 수 있다! 진군하라!"
+          },
+          {
+            "label": "백성을 지키고 의리로 인재를 모은다. (왕도 ▲)",
+            "ambitionDelta": -25,
+            "setFlag": "ch01_wangdo",
+            "replySpeakerId": "ally_lord",
+            "replySpeakerName": "주인공",
+            "replyPortraitId": "ally_lord",
+            "replyText": "무고한 백성의 피를 흘리는 일은 마음에 걸리는군. 대의와 인덕으로 천하의 민심을 얻겠다! 진군하라!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rscene_ch02",
+    "chapterIndex": 1,
+    "locationName": "청하 앞 군막 뜰",
+    "backgroundKey": "camp_courtyard",
+    "actors": [
+      { "id": "ally_lord", "name": "주인공", "spriteKey": "warlord", "xPct": 42, "yPct": 58 },
+      { "id": "ally_strategist", "name": "군사", "spriteKey": "strategist", "xPct": 58, "yPct": 56, "flipX": true },
+      { "id": "ally_cavalry", "name": "선봉장", "spriteKey": "cavalry", "xPct": 34, "yPct": 68 },
+      { "id": "ally_archer", "name": "궁수대장", "spriteKey": "archer", "xPct": 64, "yPct": 68, "flipX": true }
+    ],
+    "steps": [
+      {
+        "type": "dialogue",
+        "speakerId": "ally_strategist",
+        "speakerName": "군사",
+        "portraitId": "ally_strategist",
+        "text": "적 청하 도독이 폭우를 이용해 여울에서 수공(水攻)을 준비하고 있습니다. 호우 속에서는 화계가 봉인되나, 제 [기상변화]로 하늘을 맑게 되돌릴 수 있습니다."
+      },
+      {
+        "type": "choice",
+        "prompt": "강 건너 항복을 타진해 온 적 척후병들을 어떻게 처리할까요?",
+        "options": [
+          {
+            "label": "본보기로 단호히 억류해 적의 사기를 꺾는다. (패도 ▲)",
+            "ambitionDelta": 25,
+            "setFlag": "ch02_paedo",
+            "replySpeakerId": "ally_cavalry",
+            "replySpeakerName": "선봉장",
+            "replyPortraitId": "ally_lord",
+            "replyText": "명쾌한 결단이십니다! 제 적토마로 청하 도독의 목을 단숨에 베어오겠습니다!"
+          },
+          {
+            "label": "식량을 나눠 주고 돌려보내 적진의 동요를 유도한다. (왕도 ▲)",
+            "ambitionDelta": -25,
+            "setFlag": "ch02_wangdo",
+            "replySpeakerId": "ally_strategist",
+            "replySpeakerName": "군사",
+            "replyPortraitId": "ally_strategist",
+            "replyText": "과연 주공다운 도량이십니다. 적 병사들 사이에 주공의 명성이 퍼져나갈 것입니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rscene_ch03",
+    "chapterIndex": 2,
+    "locationName": "황야 성채 앞 본진",
+    "backgroundKey": "camp_courtyard",
+    "actors": [
+      { "id": "ally_lord", "name": "주인공", "spriteKey": "warlord", "xPct": 46, "yPct": 54 },
+      { "id": "ally_infantry", "name": "호위대장", "spriteKey": "infantry", "xPct": 33, "yPct": 62 },
+      { "id": "ally_cavalry", "name": "선봉장", "spriteKey": "cavalry", "xPct": 38, "yPct": 72 },
+      { "id": "ally_strategist", "name": "군사", "spriteKey": "strategist", "xPct": 61, "yPct": 58, "flipX": true }
+    ],
+    "steps": [
+      {
+        "type": "dialogue",
+        "speakerId": "ally_strategist",
+        "speakerName": "군사",
+        "portraitId": "ally_strategist",
+        "text": "북방의 강호 황야 패왕이 성채에서 기다리고 있습니다. 주변 황무지에서는 [지룡]이 막강한 위력을 발휘하니 지형을 십분 활용하시지요!"
+      },
+      {
+        "type": "choice",
+        "prompt": "황야 성채의 군량미를 확보했습니다. 어떻게 분배할까요?",
+        "options": [
+          {
+            "label": "전량 아군 정예병 강화와 무기 제련에 투입한다. (패도 ▲)",
+            "ambitionDelta": 25,
+            "setFlag": "ch03_paedo",
+            "replySpeakerId": "ally_lord",
+            "replySpeakerName": "주인공",
+            "replyPortraitId": "ally_lord",
+            "replyText": "승리하는 군대가 곧 정의다! 보물을 단련해 적을 압도하겠다!"
+          },
+          {
+            "label": "절반을 인근 유민들에게 나누어 민심을 수습한다. (왕도 ▲)",
+            "ambitionDelta": -25,
+            "setFlag": "ch03_wangdo",
+            "replySpeakerId": "ally_infantry",
+            "replySpeakerName": "호위대장",
+            "replyPortraitId": "ally_infantry",
+            "replyText": "백성들이 눈물을 흘리며 주공을 칭송합니다. 사기가 하늘을 찌릅니다!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rscene_ch04",
+    "chapterIndex": 3,
+    "locationName": "협곡 초입 성곽 거리",
+    "backgroundKey": "border_street",
+    "actors": [
+      { "id": "ally_lord", "name": "주인공", "spriteKey": "warlord", "xPct": 45, "yPct": 56 },
+      { "id": "ally_infantry", "name": "호위대장", "spriteKey": "infantry", "xPct": 33, "yPct": 64 },
+      { "id": "ally_archer", "name": "궁수대장", "spriteKey": "archer", "xPct": 58, "yPct": 66, "flipX": true },
+      { "id": "ally_strategist", "name": "군사", "spriteKey": "strategist", "xPct": 62, "yPct": 50, "flipX": true }
+    ],
+    "steps": [
+      {
+        "type": "dialogue",
+        "speakerId": "ally_strategist",
+        "speakerName": "군사",
+        "portraitId": "ally_strategist",
+        "text": "낙양으로 향하는 좁은 숲 협곡에 적 복병과 궁병대가 매복해 있습니다! 숲 속 적에게는 화계가 유일한 속성이니 화룡·폭염으로 숲을 불사르십시오."
+      },
+      {
+        "type": "dialogue",
+        "speakerId": "ally_infantry",
+        "speakerName": "호위대장",
+        "portraitId": "ally_infantry",
+        "text": "제가 선두에서 적의 화살을 받아내겠습니다! 협곡 맹장과 맞닥뜨리면 일기토로 목을 베겠습니다!"
+      }
+    ]
+  },
+  {
+    "id": "rscene_ch05",
+    "chapterIndex": 4,
+    "locationName": "낙양 황성 외곽 본진",
+    "backgroundKey": "camp_courtyard",
+    "actors": [
+      { "id": "ally_lord", "name": "주인공", "spriteKey": "warlord", "xPct": 46, "yPct": 52 },
+      { "id": "ally_infantry", "name": "호위대장", "spriteKey": "infantry", "xPct": 31, "yPct": 62 },
+      { "id": "ally_cavalry", "name": "선봉장", "spriteKey": "cavalry", "xPct": 38, "yPct": 72 },
+      { "id": "ally_strategist", "name": "군사", "spriteKey": "strategist", "xPct": 61, "yPct": 58, "flipX": true },
+      { "id": "ally_archer", "name": "궁수대장", "spriteKey": "archer", "xPct": 66, "yPct": 70, "flipX": true }
+    ],
+    "steps": [
+      {
+        "type": "dialogue",
+        "speakerId": "ally_strategist",
+        "speakerName": "군사",
+        "portraitId": "ally_strategist",
+        "text": "드디어 대망의 낙양 황성입니다. 거울갑옷을 두른 친위기병과 태사까지 총동원된 최강의 진영이니, 군막에서 보물 제련과 열매로 만반의 준비를 갖추십시오!"
+      },
+      {
+        "type": "choice",
+        "prompt": "최후의 일전을 앞둔 군주의 다짐 — 천하 통일 후 어떤 시대를 열겠습니까?",
+        "options": [
+          {
+            "label": "강철 같은 절대 패권으로 영원한 제국을 세운다. (패도 ▲)",
+            "ambitionDelta": 35,
+            "setFlag": "ch05_paedo",
+            "replySpeakerId": "ally_lord",
+            "replySpeakerName": "주인공",
+            "replyPortraitId": "ally_lord",
+            "replyText": "천하의 모든 검이 내 앞에 무릎 꿇을 것이다! 낙양 황성을 돌파하라!"
+          },
+          {
+            "label": "전란을 끝내고 백성이 웃는 태평성대를 연다. (왕도 ▲)",
+            "ambitionDelta": -35,
+            "setFlag": "ch05_wangdo",
+            "replySpeakerId": "ally_lord",
+            "replySpeakerName": "주인공",
+            "replyPortraitId": "ally_lord",
+            "replyText": "오늘의 승리가 마지막 전쟁이 되게 하겠다! 대의를 위해 진군하라!"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "red_hare",
+    "name": "적토마",
+    "slot": "accessory",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "move": 1 },
+    "hooks": [{ "type": "on_move_ignore_zoc" }],
+    "description": "이동력 +1, 적 ZOC 무시 돌격 이동"
+  },
+  {
+    "id": "twin_swords",
+    "name": "자웅일대검",
+    "slot": "weapon",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "atk": 12 },
+    "hooks": [{ "type": "on_counter_recounter", "ratio": 0.75 }],
+    "description": "적 반격 시 75% 피해로 즉시 재반격"
+  },
+  {
+    "id": "sky_piercer",
+    "name": "방천화극",
+    "slot": "weapon",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "atk": 16 },
+    "hooks": [{ "type": "on_kill_chain_attack" }],
+    "description": "적 격파 시 사거리 내 다른 적 1부대 추가 인도 공격"
+  },
+  {
+    "id": "green_dragon_blade",
+    "name": "청룡언월도",
+    "slot": "weapon",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "atk": 15 },
+    "hooks": [{ "type": "on_attack_no_counter" }],
+    "description": "공격 시 적의 물리 반격을 완전 봉쇄"
+  },
+  {
+    "id": "serpent_spear",
+    "name": "장팔사모",
+    "slot": "weapon",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "atk": 14 },
+    "hooks": [{ "type": "on_attack_pierce_line" }],
+    "description": "대상 뒤 일렬 1칸의 적까지 동시 관통 공격"
+  },
+  {
+    "id": "imperial_seal",
+    "name": "옥새",
+    "slot": "accessory",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "mor": 15 },
+    "hooks": [{ "type": "on_attack_force_crit" }],
+    "description": "모든 물리 공격 치명타 100% 확정"
+  },
+  {
+    "id": "silver_armor",
+    "name": "백은갑옷",
+    "slot": "armor",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "def": 14 },
+    "hooks": [{ "type": "on_damage_magic_reduce", "mult": 0.5 }],
+    "description": "받는 모든 책략 피해 50% 경감"
+  },
+  {
+    "id": "feather_fan",
+    "name": "백우선",
+    "slot": "weapon",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "spi": 16 },
+    "hooks": [{ "type": "on_skill_mp_reduce", "mult": 0.5 }],
+    "description": "책략 시전 시 MP 소모량 50% 절감"
+  },
+  {
+    "id": "qinggang_sword",
+    "name": "청공검",
+    "slot": "weapon",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "atk": 14 },
+    "hooks": [{ "type": "on_attack_bonus_vs_category", "category": "cavalry", "mult": 1.5 }],
+    "description": "기병계 대상 물리 공격 피해 +50% 특효"
+  },
+  {
+    "id": "mirror_armor",
+    "name": "거울갑옷",
+    "slot": "armor",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "def": 15 },
+    "hooks": [{ "type": "on_ranged_immune" }],
+    "description": "궁병 등 원거리 물리 공격 피해를 완전 무효화"
+  },
+  {
+    "id": "molwoo_arrows",
+    "name": "몰우전",
+    "slot": "accessory",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "atk": 8, "agi": 8 },
+    "hooks": [{ "type": "on_attack_override_pattern", "pattern": "ranged_bow" }],
+    "description": "공격 사거리를 간접 2칸(궁병 패턴)으로 전환"
+  },
+  {
+    "id": "heavenly_tome",
+    "name": "둔갑천서",
+    "slot": "accessory",
+    "rarity": "treasure",
+    "max_level": 9,
+    "stat_bonuses": { "spi": 12 },
+    "hooks": [{ "type": "on_skill_copy_adjacent" }],
+    "description": "인접한 아군 부대가 보유한 책략을 복사해 시전 가능"
+  }
+]

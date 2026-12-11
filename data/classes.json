@@ -1,0 +1,127 @@
+[
+  {
+    "id": "warlord",
+    "name": "군주",
+    "short_label": "군",
+    "category": "warlord",
+    "move": 5,
+    "base_hp": 140,
+    "hp_per_level": 10,
+    "base_mp": 35,
+    "mp_per_level": 3,
+    "stat_grades": {
+      "atk": "A",
+      "spi": "A",
+      "def": "A",
+      "agi": "A",
+      "mor": "S"
+    },
+    "attack_pattern": "melee_4",
+    "move_cost_group": "infantry",
+    "terrain_affinity_group": "infantry",
+    "magic_damage_taken_mult": 1.0,
+    "learnable_skills": ["fire_bolt", "heal_minor"]
+  },
+  {
+    "id": "infantry",
+    "name": "보병",
+    "short_label": "보",
+    "category": "infantry",
+    "move": 4,
+    "base_hp": 140,
+    "hp_per_level": 9,
+    "base_mp": 15,
+    "mp_per_level": 1,
+    "stat_grades": {
+      "atk": "B",
+      "spi": "C",
+      "def": "S",
+      "agi": "B",
+      "mor": "A"
+    },
+    "attack_pattern": "melee_8",
+    "move_cost_group": "infantry",
+    "terrain_affinity_group": "infantry",
+    "magic_damage_taken_mult": 1.0,
+    "learnable_skills": []
+  },
+  {
+    "id": "cavalry",
+    "name": "기병",
+    "short_label": "기",
+    "category": "cavalry",
+    "move": 6,
+    "base_hp": 132,
+    "hp_per_level": 9,
+    "base_mp": 12,
+    "mp_per_level": 1,
+    "stat_grades": {
+      "atk": "S",
+      "spi": "C",
+      "def": "A",
+      "agi": "B",
+      "mor": "B"
+    },
+    "attack_pattern": "melee_4",
+    "move_cost_group": "cavalry",
+    "terrain_affinity_group": "cavalry",
+    "magic_damage_taken_mult": 1.0,
+    "learnable_skills": []
+  },
+  {
+    "id": "archer",
+    "name": "궁병",
+    "short_label": "궁",
+    "category": "archer",
+    "move": 4,
+    "base_hp": 112,
+    "hp_per_level": 7,
+    "base_mp": 16,
+    "mp_per_level": 1,
+    "stat_grades": {
+      "atk": "A",
+      "spi": "C",
+      "def": "C",
+      "agi": "S",
+      "mor": "B"
+    },
+    "attack_pattern": "ranged_bow",
+    "move_cost_group": "archer",
+    "terrain_affinity_group": "archer",
+    "magic_damage_taken_mult": 1.0,
+    "learnable_skills": []
+  },
+  {
+    "id": "strategist",
+    "name": "책사",
+    "short_label": "책",
+    "category": "strategist",
+    "move": 4,
+    "base_hp": 100,
+    "hp_per_level": 6,
+    "base_mp": 70,
+    "mp_per_level": 6,
+    "stat_grades": {
+      "atk": "C",
+      "spi": "S",
+      "def": "C",
+      "agi": "B",
+      "mor": "A"
+    },
+    "attack_pattern": "melee_4",
+    "move_cost_group": "strategist",
+    "terrain_affinity_group": "strategist",
+    "magic_damage_taken_mult": 0.9,
+    "learnable_skills": [
+      "fire_dragon",
+      "blaze_line",
+      "wind_gust",
+      "water_dragon",
+      "earth_dragon",
+      "suzaku",
+      "heal_minor",
+      "return_action",
+      "change_weather"
+    ]
+  }
+]
